@@ -73,3 +73,23 @@ Sistema basato su architettura **client-server separata**.
 
 ```bash
 docker compose up --build
+```
+
+---
+
+## Preview
+Una breve panoramica delle schermate principali dell'applicazione.
+
+### Home page
+<img width="1101" height="640" alt="home" src="https://github.com/user-attachments/assets/24d83c52-154e-4b58-b571-927c5cc1cdd8" />
+
+### Dashboard Page
+<img width="1096" height="643" alt="azienda-dashboard" src="https://github.com/user-attachments/assets/e8ff228d-4573-4660-a04a-49825f2f3c90" />
+
+### Annunci
+<img width="1105" height="644" alt="annunci" src="https://github.com/user-attachments/assets/958eb777-ac2a-4ccc-b2ac-ba3bab2b6dc3" />
+
+### Dettagli Annuncio
+<img width="1097" height="645" alt="dettagli-annuncio" src="https://github.com/user-attachments/assets/910d189b-7de8-4fc8-8f00-aa9237240918" />
+
+---
