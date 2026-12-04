@@ -91,5 +91,3 @@ Una breve panoramica delle schermate principali dell'applicazione.
 
 ### Dettagli Annuncio
 <img width="1097" height="645" alt="dettagli-annuncio" src="https://github.com/user-attachments/assets/910d189b-7de8-4fc8-8f00-aa9237240918" />
-
----
