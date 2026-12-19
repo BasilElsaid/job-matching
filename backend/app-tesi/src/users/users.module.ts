@@ -4,6 +4,7 @@ import { UsersService } from './users.service';
 import { UsersController } from './users.controller';
 import { Job, JobSchema } from '../jobs/job.schema';
 import { User, UserSchema } from './user.schema';
+import { AdminSeedService } from './admin-seed.service';
 
 @Module({
   imports: [
@@ -13,7 +14,7 @@ import { User, UserSchema } from './user.schema';
     ]),
   ],
   controllers: [UsersController],
-  providers: [UsersService],
+  providers: [UsersService, AdminSeedService],
   exports: [UsersService],
 })
 export class UsersModule {}
