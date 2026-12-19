@@ -84,7 +84,7 @@ Il comando `cp .env.example .env` crea il file `.env` locale con le variabili ne
 - **Email:** `admin@admin.it`
 - **Password:** `admin`
 
-Credenziali create automaticamente all'avvio e lasciate pubbliche **volutamente solo per uso demo/portfolio in locale**, per permettere di testare subito il ruolo `ADMIN` senza passaggi extra.
+Credenziali create automaticamente all'avvio e lasciate pubbliche **volutamente solo per uso demo in locale**, per permettere di testare subito il ruolo `ADMIN` senza passaggi extra.
 
 ---
 
