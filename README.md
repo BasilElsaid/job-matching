@@ -71,9 +71,14 @@ Sistema basato su architettura **client-server separata**.
 
 ### Avvio progetto
 
+L'applicazione può essere avviata con Docker Compose, includendo frontend Angular, NestJS e MongoDB.
+
 ```bash
+cp .env.example .env
 docker compose up --build
 ```
+
+Il comando `cp .env.example .env` crea il file `.env` locale con le variabili necessarie a Docker.  
 
 ---
 
